@@ -1,0 +1,5 @@
+{
+  "name": "Zen IPTV Player",
+  "description": "A sleek and modern web-based IPTV player that allows you to load and watch M3U playlists directly in your browser. Features a clean interface, channel grouping, and search functionality.",
+  "requestFramePermissions": []
+}
